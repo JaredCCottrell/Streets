@@ -75,3 +75,6 @@ crashlytics-build.properties
 *.swp
 *.swo
 *~
+
+# Claude Code per-machine settings
+.claude/settings.local.json
